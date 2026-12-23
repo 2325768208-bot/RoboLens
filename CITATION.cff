@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If RoboLens helped your research, please consider citing this software. Citation is optional."
+type: software
+title: "RoboLens"
+authors:
+  - family-names: "董"
+    given-names: "昱棋"
+version: "0.0.9"
+abstract: "A local tool for inspecting, reviewing and trimming LeRobot v2.1 and v3.0 demonstrations with synchronized video and action traces."
+keywords:
+  - robotics
+  - LeRobot
+  - imitation learning
+  - data quality

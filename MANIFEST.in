@@ -1,0 +1,14 @@
+include LICENSE LICENSE.en.md CITATION.cff
+include README.en.md THIRD_PARTY.md NOTICE.md CHANGELOG.md CONTRIBUTING.md SECURITY.md
+include docs/analysis.md docs/comparison.md docs/guide.md docs/public-samples.md
+include docs/release.md docs/ui-review.md docs/video.md
+include docs/analysis.example.json docs/public_samples.json
+include docs/images/overview-zh.png docs/images/overview-en.png
+include docs/images/review-zh.png docs/images/review-en.png
+include examples/pick_and_place.py
+include scripts/*.py tests/*.py
+include web/package.json web/package-lock.json web/tsconfig.json web/index.html web/.prettierrc.json web/*.ts
+recursive-include web/src *.tsx *.ts *.css *.svg
+recursive-include web/tests *.ts
+prune work
+prune web/node_modules

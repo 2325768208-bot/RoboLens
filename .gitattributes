@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.png binary
+src/robolens/static/assets/app.js linguist-generated=true
+src/robolens/static/assets/index.css linguist-generated=true
+src/robolens/static/assets/licenses.txt linguist-generated=true
+web/package-lock.json linguist-generated=true

@@ -1,0 +1,17 @@
+{
+  "interval_tolerance": 0.2,
+  "grid_tolerance_s": 0.0001,
+  "short_s": 0.25,
+  "head_idle_s": 2.0,
+  "idle_s": 1.0,
+  "tail_idle_s": 2.0,
+  "duration_pct": 20.0,
+  "idle_abs": 0.000001,
+  "idle_fraction": 0.005,
+  "spike_mad": 8.0,
+  "spike_fraction": 0.25,
+  "spike_abs": 0.000001,
+  "active_step_factor": 4.0,
+  "include_gripper_spikes": false,
+  "min_steps": 8
+}

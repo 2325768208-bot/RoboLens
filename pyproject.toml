@@ -1,0 +1,50 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "robolens"
+version = "0.0.9"
+description = "Inspect, review and trim local LeRobot v2.1 and v3.0 datasets without modifying the source"
+authors = [{name = "董昱棋"}]
+license = "LicenseRef-RoboLens-Attribution-1.0"
+license-files = ["LICENSE", "LICENSE.en.md", "NOTICE.md", "THIRD_PARTY.md"]
+keywords = ["lerobot", "robotics", "dataset", "imitation-learning", "data-quality"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering",
+]
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["pyarrow>=19"]
+
+[project.optional-dependencies]
+video = ["av>=14", "pillow>=11", "numpy>=1.26"]
+web = ["av>=14", "pillow>=11", "numpy>=1.26", "fastapi>=0.115,<1", "pydantic>=2,<3", "uvicorn>=0.30,<1"]
+test = ["pytest>=8", "httpx>=0.27,<1"]
+
+[project.scripts]
+robolens = "robolens.cli:main"
+
+[tool.setuptools]
+include-package-data = false
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["robolens"]
+namespaces = false
+
+[tool.setuptools.package-data]
+robolens = [
+    "static/index.html",
+    "static/assets/app.js",
+    "static/assets/index.css",
+    "static/assets/mark.svg",
+    "static/assets/licenses.txt",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

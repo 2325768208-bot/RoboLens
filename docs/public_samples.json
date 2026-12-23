@@ -1,0 +1,180 @@
+{
+  "lerobot/aloha_sim_transfer_cube_human": {
+    "revision": "6a43d500f101255823a9d2b9dc244eeb01a2cd31",
+    "license": "mit",
+    "episodes": 50,
+    "frames": 20000,
+    "fps": 50,
+    "action": [
+      14
+    ],
+    "state": [
+      14
+    ],
+    "sha256": {
+      "data/chunk-000/file-000.parquet": "8d02ba269356ed960741c3169e8106383b960583e9cd1e5960a0495580a9d6c2",
+      "data/chunk-000/file-001.parquet": "511f9e17bdf1599772ea9cf81ad8da847363e7183924945f07f58f14b23dea3a",
+      "data/chunk-000/file-002.parquet": "b1c03ed840cd018748b51dc5c9a2d0cdf20cee051214725cfbef2742ca274b96",
+      "meta/episodes/chunk-000/file-000.parquet": "2a96dd73c97d073a43348b2160d4b68521b219e8e243f4928b916d9ec4b812c7",
+      "meta/info.json": "3fbcb7c176bed7cb429bc739d9d7451d1611551e7cb714e19b61a6453feedd85",
+      "meta/stats.json": "462ea852bacc026e084b8be4be50581b26f6d33aaa36f3511001b04d479e2fce",
+      "meta/tasks.parquet": "88e4da70baacabbc7f4f9ebfe2190a8e5310b3920a938457fc40b36c11e008f7",
+      "videos/observation.images.top/chunk-000/file-000.mp4": "e16528b7da7dd433a60cb0e17c59689fc834be43fc0f0b24586377c833fcd0de"
+    }
+  },
+  "lerobot/aloha_sim_transfer_cube_scripted": {
+    "revision": "c5467ba9059e4c65f27775ced212076980a173fb",
+    "license": "apache-2.0",
+    "episodes": 50,
+    "frames": 20000,
+    "fps": 50,
+    "action": [
+      14
+    ],
+    "state": [
+      14
+    ],
+    "sha256": {
+      "data/chunk-000/file-000.parquet": "4c74dc47dd06f33105116031d9024abaa1080847dbff99629be01a2d6367e441",
+      "meta/episodes/chunk-000/file-000.parquet": "96acb6fdda23b08b1ee91ab2d54a6f0916ff53756830ab4e4dea908d2962ff74",
+      "meta/info.json": "18de12c3529c1d6dcde6fe191891a5c34e4bc8168a22a7bb007c05e4014b6ea7",
+      "meta/stats.json": "38ad17be27075c1df8dc18e86d46f9d68b792bfeb3d03fa8a620d4771df9a161",
+      "meta/tasks.parquet": "445df3eac001a962f7b3ae0954047937040d3a3b8fe0118246df8e511d48a6b5",
+      "videos/observation.images.top/chunk-000/file-000.mp4": "e5ec22a4a4a42b7f987231694e32b37148b99e6e063a80d43f8fbfdb2f748024"
+    }
+  },
+  "lerobot/pusht": {
+    "revision": "7628202a2180972f291ba1bc6723834921e72c19",
+    "license": "mit",
+    "episodes": 206,
+    "frames": 25650,
+    "fps": 10,
+    "action": [
+      2
+    ],
+    "state": [
+      2
+    ],
+    "sha256": {
+      "data/chunk-000/file-000.parquet": "9abc0431f12d10c33b5b37b1bf1e6e557c8ae1c8c29fb86658969e48fcbbbf01",
+      "meta/episodes/chunk-000/file-000.parquet": "bc1226f33d3d1635ec1954f9942073709be8e106fde5f4f16b9d52edc4e0ebc4",
+      "meta/info.json": "0b46becc21ad92b117da1e95daf44110bb21d0bde75638b4ad167c8ccd959d38",
+      "meta/stats.json": "2a58f97df48893274c587fdf09f5cecb31fe385b1e188a82197a8972ccfb9d6d",
+      "meta/tasks.parquet": "95535f5152771bc0a6ab0fd93d23d7c1fecd9b7a13dc117852dfdd94f5b2c711",
+      "videos/observation.image/chunk-000/file-000.mp4": "f58d11857651dad5983c021b56a50a68a6ce19068834c1fb5cac099219fb3a78"
+    }
+  },
+  "ewinchell07/so101-spinning-table-failures": {
+    "revision": "7b5ffc894dc2c725ba2174fc309685696dc3dc7a",
+    "license": "apache-2.0",
+    "episodes": 3,
+    "frames": 1012,
+    "fps": 30,
+    "action": [
+      6
+    ],
+    "state": [
+      6
+    ],
+    "sha256": {
+      "data/chunk-000/file-000.parquet": "d12c01c5609120fc7090f3934794dd720d290b4836d288b33ba3510b6e6ec026",
+      "meta/episodes/chunk-000/file-000.parquet": "4b6dc15d0891091239f172cd9d6abc2ee4e97d3167af8a313580b53ca7d365da",
+      "meta/info.json": "c84879087d349106bb58b71e2088022bf05473020559f4e35a081d619ab365c6",
+      "meta/stats.json": "f6cd95246ba495fb67d5f1c9f91bd7c10cb0f530d2a8caeeae6f20675770f6a4",
+      "meta/tasks.parquet": "4bb7d32ac7351bbcae81d300b3bfc5bc6cc0f6c69c7b1a32c19f75aa1ceb3a0a",
+      "videos/observation.images.head/chunk-000/file-000.mp4": "538ba7641e4772fc8699d78b1f26971cc15c7f3ca4dee865bdde9e04ddffb2a3",
+      "videos/observation.images.head_depth/chunk-000/file-000.mp4": "1e66e3552b7302caecb2d2df4b5c25d0942f19ac6f20e1b6c9221e8e7fd3ebbe",
+      "videos/observation.images.wrist/chunk-000/file-000.mp4": "b878a87073e490342b2c7cb26d6b07e2e86e0368a7dce50b8fe3676bf1813b19"
+    }
+  },
+  "ewinchell07/so101-spinning-table-success-head-wrist": {
+    "revision": "ecaaf28ecb4a3fab4fe6e83a1f488cbfa692663d",
+    "license": "apache-2.0",
+    "episodes": 25,
+    "frames": 8830,
+    "fps": 30,
+    "action": [
+      6
+    ],
+    "state": [
+      6
+    ],
+    "sha256": {
+      "data/chunk-000/file-000.parquet": "28609c1675b07e0f0e683f7d9d81b8d7c36e77aebdff7f0d01fdcc2195456e8e",
+      "meta/episodes/chunk-000/file-000.parquet": "05258bc57572bdb04cca06bbba8ef810fda0cd6880cc386a0d8480bd538c4264",
+      "meta/info.json": "86d237a2b9cefd3dc1c0b97365cfd107c376ab92d457508aa0e58f8e19201791",
+      "meta/stats.json": "e0b0f830f1a916cda5f6903df5036e2a240b47b366bab9ba229e31c1789b5ef9",
+      "meta/tasks.parquet": "ae194ac7d8e24eace7b61d3d62b653847b677b219b2f08577d68ee665bf73e4e",
+      "videos/observation.images.head/chunk-000/file-000.mp4": "dbc9d418634fc94866da8e89484ea79ea9e3bf559717f1413e3e0704adfaff4a",
+      "videos/observation.images.head_depth/chunk-000/file-000.mp4": "3c93e4df2fc9b3c81e7dba3f0d3e5eb8e4745ab945eeee9a4713fe8887db21eb",
+      "videos/observation.images.head_depth/chunk-000/file-001.mp4": "5a6e0bcf48807a67e8f83405e023094bb3cf40d8a92e92304975d560eeb7d45d",
+      "videos/observation.images.head_depth/chunk-000/file-002.mp4": "333c02ca61916b634a54b38fe43b6540ae5bddfeee7317cd279caf2da6520600",
+      "videos/observation.images.head_depth/chunk-000/file-003.mp4": "c6076f8b5367f339b0a78307667dc58a842b120833ea339793846c9f1c6bfa24",
+      "videos/observation.images.wrist/chunk-000/file-000.mp4": "11c513f0c4bedacdb2350f3c3eb69eb1d08a315600eadb72ce93afd8ae819658"
+    }
+  },
+  "lerobot/svla_so101_pickplace": {
+    "revision": "f641879e22172be7e8161d5e6c1503c2d2feb657",
+    "license": "apache-2.0",
+    "episodes": 50,
+    "frames": 11939,
+    "fps": 30,
+    "action": [
+      6
+    ],
+    "state": [
+      6
+    ],
+    "sha256": {
+      "data/chunk-000/file-000.parquet": "579ad57e2454359fa9f2c0e83525991bd2e0305b7b2914d0b1181da3c6ad9949",
+      "meta/episodes/chunk-000/file-000.parquet": "191998bffd2680c477a4000270cf943bc423ba5fb54ee8b8244b57db062c5209",
+      "meta/info.json": "254909942a6cbfb4692a239e4d0aa5c68ec8eb16f81b6593985ea7f2bb2823e3",
+      "meta/stats.json": "4ae86bed785e0f98914812e87736e216139a22b43cf2b990e68384d85168c3c8",
+      "meta/tasks.parquet": "1040cdef3328ec4376587152647df8e725e80a04210c426f891719e691c88533",
+      "videos/observation.images.side/chunk-000/file-000.mp4": "3b0f30282b21764fad29d46f4133e66e303dfcb95803510c790ca53dfd2bfe50",
+      "videos/observation.images.up/chunk-000/file-000.mp4": "73d93dae2091cb1b11995d17c34f67c1ec18db005e70acdf896d2307b47406d1"
+    }
+  },
+  "lerobot/xarm_lift_medium": {
+    "revision": "79efb0e3cef0e530ddec4b8569b190966ab45808",
+    "license": "mit",
+    "episodes": 800,
+    "frames": 20000,
+    "fps": 15,
+    "action": [
+      4
+    ],
+    "state": [
+      4
+    ],
+    "sha256": {
+      "data/chunk-000/file-000.parquet": "3648546141a69b011cff8702419ba4842e56aec24b13fca88bd9579c43782814",
+      "meta/episodes/chunk-000/file-000.parquet": "cecb7e76eb61a872521fcada2f2b28e9fed5e84d9b970fcfa2caf23192d14da6",
+      "meta/info.json": "2dd3ea80750521bdd4601f4031c1ed425066c1c83ae3b7feabe01c36287dc635",
+      "meta/stats.json": "d2720003cf289f42938a5685135c954f38f6610abc6cfe5b76fc9cc0b89cfbc6",
+      "meta/tasks.parquet": "eeebda12965fb1a6a746cddd25f3e8342c191f1b523a8027bf0024b57141d34b",
+      "videos/observation.image/chunk-000/file-000.mp4": "3a4928a60b5dc334915fe8a4fe3a152bd9aa9e6d7cbb571402457ceb71ae0f2d"
+    }
+  },
+  "lerobot/xarm_lift_medium_replay": {
+    "revision": "1da06eafab3a2e6ad52e36edfba6583bd6378d19",
+    "license": "mit",
+    "episodes": 800,
+    "frames": 20000,
+    "fps": 15,
+    "action": [
+      4
+    ],
+    "state": [
+      4
+    ],
+    "sha256": {
+      "data/chunk-000/file-000.parquet": "9d85c96b5f1df39f1ab5f22cb39688919845c1724b0b978001e6dd4298dca5be",
+      "meta/episodes/chunk-000/file-000.parquet": "f2b8bea6ef848020a360589e874314f55c563447e559cded35e9d1987c65f91c",
+      "meta/info.json": "2dd3ea80750521bdd4601f4031c1ed425066c1c83ae3b7feabe01c36287dc635",
+      "meta/stats.json": "35ba91ab8e7866b447721f4382085c43e7e1226410d22331805007cd63f4f552",
+      "meta/tasks.parquet": "eeebda12965fb1a6a746cddd25f3e8342c191f1b523a8027bf0024b57141d34b",
+      "videos/observation.image/chunk-000/file-000.mp4": "ca252660b310b8744b9a9b1dabf15f12e5da6b89e9528c1f5bac4d2f8bd2ac1a"
+    }
+  }
+}

@@ -1,0 +1,102 @@
+name: CI
+
+on: [push, pull_request, workflow_dispatch]
+
+permissions:
+  contents: read
+
+jobs:
+  python:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ["3.10", "3.13"]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python -m pip install -e ".[web,test]" build
+      - run: python -m pip check
+      - run: python -m pytest -q
+      - name: Build and check both distributions
+        run: |
+          python -m build
+          python scripts/check_release.py dist/*.whl dist/*.tar.gz
+      - name: Verify core wheel outside the checkout
+        run: |
+          python -m venv "$RUNNER_TEMP/core"
+          "$RUNNER_TEMP/core/bin/python" -m pip install dist/*.whl
+          cd "$RUNNER_TEMP"
+          source core/bin/activate
+          robolens demo demo --no-video
+          robolens check demo
+          rc=0
+          robolens analyze demo -o report.json || rc=$?
+          test "$rc" -eq 1
+          python -c 'import json; assert json.load(open("report.json"))["summary"]["timing_errors"] == 2'
+
+  dashboard:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.13"
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: "22"
+      - run: python -m pip install -e ".[web]"
+      - run: npm --prefix web ci
+      - run: npm --prefix web run build
+      - name: Check bundled assets
+        run: git diff --exit-code -- src/robolens/static/
+      - run: npx playwright install --with-deps chromium
+        working-directory: web
+      - run: python scripts/prepare_ui_tests.py --synthetic-only
+
+  windows:
+    runs-on: windows-latest
+    timeout-minutes: 20
+    env:
+      PYTHONUTF8: "1"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+          architecture: x64
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: "22"
+      - run: python -m pip install -e ".[web,test]" build
+      - run: python -m pip check
+      - run: python -m pytest -q -rs
+      - run: python -m build
+      - name: Check distributions and install web wheel in a clean environment
+        shell: pwsh
+        run: |
+          $wheel = (Get-Item dist/*.whl).FullName
+          $source = (Get-Item dist/*.tar.gz).FullName
+          python scripts/check_release.py $wheel $source
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          Set-Location $env:RUNNER_TEMP
+          python -m venv smoke
+          .\smoke\Scripts\python.exe -m pip install "${wheel}[web]"
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          .\smoke\Scripts\robolens.exe demo "中文 示例"
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          .\smoke\Scripts\robolens.exe check "中文 示例"
+      - run: npm --prefix web ci
+      - run: npx playwright install chromium
+        working-directory: web
+      - run: python scripts/prepare_ui_tests.py --synthetic-only
